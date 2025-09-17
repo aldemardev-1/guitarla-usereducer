@@ -78,7 +78,13 @@ export default function Header({ cart,  dispatch } : HeaderProps ) {
                                                         <button
                                                             className="btn btn-danger"
                                                             type="button"
-                                                            onClick={() => dispatch({type: 'remove-from-cart', payload : {id: guitar.id}})}
+                                                            onClick={
+                                                                () => 
+                                                                dispatch({
+                                                                    type: 'remove-from-cart', 
+                                                                    payload : {id: guitar.id}
+                                                                })
+                                                            }
                                                         >
                                                             X
                                                         </button>
